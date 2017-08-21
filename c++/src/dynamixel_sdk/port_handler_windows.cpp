@@ -32,9 +32,8 @@
 
 #if defined(_WIN32) || defined(_WIN64)
 #define WINDLLEXPORT
-#endif
 
-#include "dynamixel_sdk_windows/port_handler_windows.h"
+#include "port_handler_windows.h"
 
 #include <stdio.h>
 #include <string.h>
@@ -238,3 +237,5 @@ DXL_HAL_OPEN_ERROR:
   closePort();
   return false;
 }
+
+#endif
